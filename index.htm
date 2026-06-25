@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AutoNews - Mobil & Motor Terbaru</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#0d47a1,#1976d2);
+    color:white;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+}
+
+.hero{
+    background:url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=80');
+    background-size:cover;
+    background-position:center;
+    height:500px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.hero-content{
+    background:rgba(0,0,0,0.6);
+    color:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.section{
+    padding:60px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:32px;
+    color:#0d47a1;
+}
+
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:#1976d2;
+    font-size:22px;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+.btn{
+    display:inline-block;
+    background:#1976d2;
+    color:white;
+    text-decoration:none;
+    padding:10px 20px;
+    border-radius:8px;
+    margin-top:10px;
+}
+
+.news{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    nav ul{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .hero h1{
+        font-size:32px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">🚗 AutoNews</div>
+    <nav>
+        <ul>
+            <li><a href="#">Beranda</a></li>
+            <li><a href="#">Mobil</a></li>
+            <li><a href="#">Motor</a></li>
+            <li><a href="#">Review</a></li>
+            <li><a href="#">Kontak</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Mobil & Motor Terbaru 2026</h1>
+        <p>Informasi, Harga, Review dan Spesifikasi Kendaraan Terbaru</p>
+    </div>
+</section>
+
+<section class="section">
+    <h2 class="section-title">🚗 Mobil Terbaru</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" alt="">
+            <div class="card-content">
+                <h3>Toyota Yaris Cross</h3>
+                <p>SUV modern dengan teknologi hybrid dan fitur keselamatan lengkap.</p>
+                <div class="price">Rp 450 Juta</div>
+                <a href="#" class="btn">Detail</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d" alt="">
+            <div class="card-content">
+                <h3>Honda HR-V RS Turbo</h3>
+                <p>Desain sporty, mesin turbo bertenaga dan kabin premium.</p>
+                <div class="price">Rp 550 Juta</div>
+                <a href="#" class="btn">Detail</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341" alt="">
+            <div class="card-content">
+                <h3>Hyundai Ioniq 5</h3>
+                <p>Mobil listrik futuristik dengan jarak tempuh yang impresif.</p>
+                <div class="price">Rp 800 Juta</div>
+                <a href="#" class="btn">Detail</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="section" style="background:#eef4ff;">
+    <h2 class="section-title">🏍️ Motor Terbaru</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39" alt="">
+            <div class="card-content">
+                <h3>Honda PCX 160</h3>
+                <p>Skutik premium dengan fitur modern dan irit bahan bakar.</p>
+                <div class="price">Rp 35 Juta</div>
+                <a href="#" class="btn">Detail</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1558980394-df9f2d2b3d42" alt="">
+            <div class="card-content">
+                <h3>Yamaha NMAX Turbo</h3>
+                <p>Motor matic premium dengan performa tinggi dan nyaman.</p>
+                <div class="price">Rp 45 Juta</div>
+                <a href="#" class="btn">Detail</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517846693594-1567da72af75" alt="">
+            <div class="card-content">
+                <h3>Kawasaki Ninja ZX-25R</h3>
+                <p>Motor sport 250cc dengan desain agresif dan tenaga besar.</p>
+                <div class="price">Rp 110 Juta</div>
+                <a href="#" class="btn">Detail</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <h2 class="section-title">📰 Berita Otomotif</h2>
+
+    <div class="news">
+        <h3>Tren Mobil Listrik Semakin Meningkat di Indonesia</h3>
+        <p>Penjualan kendaraan listrik terus bertumbuh berkat dukungan infrastruktur dan insentif pemerintah.</p>
+    </div>
+
+    <div class="news">
+        <h3>Motor Hybrid Menjadi Inovasi Baru Tahun 2026</h3>
+        <p>Pabrikan mulai menghadirkan motor hybrid yang lebih hemat bahan bakar dan ramah lingkungan.</p>
+    </div>
+
+    <div class="news">
+        <h3>Teknologi ADAS Menjadi Standar Kendaraan Modern</h3>
+        <p>Fitur keselamatan pintar semakin banyak diterapkan pada mobil terbaru.</p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 AutoNews Indonesia | Portal Mobil & Motor Terbaru</p>
+</footer>
+
+</body>
+</html>
